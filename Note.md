@@ -15,7 +15,7 @@
 
 ・ デザインパターン  
 　- 入れ子の本棚→compositeパターン  
-  - zip/jpgなどの混在する形式→Abstruct Factory Methodパターン  
+　- zip/jpgなどの混在する形式→Abstruct Factory Methodパターン  
 　とか？  
 
 ・ どこまでMVVMを徹底するか  
@@ -23,6 +23,6 @@
 　- 最低限ロジックはMに追い出してなんでもVMに書くのはやめたい  
 　- Bindingを使う。  
 
-
+・あんまりこだわるとファーム屋さんには利益がないわりに手間ばかり増えそう
 
 　
