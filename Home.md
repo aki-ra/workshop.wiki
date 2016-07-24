@@ -4,4 +4,4 @@
 * 多目的画像ビューワ
 
 ### 参加者
-@alotcl1222, @mh0817, @aki-ra
+alotcl1222, mh0817, aki-ra
